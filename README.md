@@ -1,6 +1,6 @@
 ﻿# piskabolit999
 
-I build small tools for AI coding agents, and the occasional desktop toy.
+I make small, handy tools for everyday life, and I know how to build with AI.
 
 ## What I'm working on
 
