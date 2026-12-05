@@ -1,4 +1,4 @@
-﻿# small-mini-dev
+﻿# Galaxy Eater Crab
 
 I make small, handy tools for everyday life, and I know how to build with AI.
 
