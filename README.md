@@ -1,4 +1,4 @@
-﻿# piskabolit999
+﻿# small-mini-dev
 
 I make small, handy tools for everyday life, and I know how to build with AI.
 
